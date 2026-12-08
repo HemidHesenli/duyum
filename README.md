@@ -1,6 +1,12 @@
 # Duyum · Uşaq inkişaf mərkəzi
 
-Code Academy «Agentlik Günü», Sifariş №1. Komanda: Mürvət, Elgün, Həmid.
+Code Academy «Agentlik Günü», Sifariş №1. Agentlik: **Duyum**.
+
+| Üzv | Rol | Nə etdi |
+|---|---|---|
+| Mürvət | **Dizayner** (UI/UX və brend) | Brend pasportu, palitra, şriftlər (Baloo 2 + Poppins), «İki göz» konsepti və lens keçidi, uşaq/valideyn görünüşü, loqo, telefon görünüşü |
+| Elgün | **Deploy** (yayım və canlı mühit) | GitHub reposu, Netlify-a yayım, mühit dəyişənləri, Netlify qorumasının tənzimlənməsi, canlı yoxlama və canlı mühit xətalarının həlli |
+| Həmid | **Admin panel** (backend və təhlükəsizlik) | Supabase bazası, email + parol + 2FA giriş, RLS qaydaları, qəbul/mesaj/test idarəsi, mütəxəssis CRUD + foto, formaların bazaya bağlanması |
 
 **Canlı sayt:** https://duyum-az.netlify.app · **Brend pasportu:** [BREND-PASPORTU.md](BREND-PASPORTU.md)
 
