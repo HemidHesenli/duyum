@@ -11,10 +11,18 @@ import { WhatsappIcon } from "./ui";
 
 const SLOTS = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00"];
 
+/** Bakı vaxtı ilə bu günün tarixi (server UTC-də, ziyarətçi başqa saat qurşağında ola bilər) */
+function bakuToday() {
+  const [y, m, d] = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Baku", year: "numeric", month: "2-digit", day: "2-digit" })
+    .format(new Date())
+    .split("-")
+    .map(Number);
+  return new Date(y, m - 1, d, 12, 0, 0, 0);
+}
+
 function nextDays(n: number) {
   const out: Date[] = [];
-  const d = new Date();
-  d.setHours(12, 0, 0, 0);
+  const d = bakuToday();
   while (out.length < n) {
     d.setDate(d.getDate() + 1);
     if (d.getDay() !== 0) out.push(new Date(d)); // bazar günü işləmirik
