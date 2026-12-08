@@ -6,14 +6,6 @@ const nextConfig: NextConfig = {
     // admin paneldən yüklənən mütəxəssis fotoları
     remotePatterns: [{ protocol: "https", hostname: "vzihqqrtxladbhwczfon.supabase.co", pathname: "/storage/v1/object/public/**" }],
   },
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
 };
 
 export default nextConfig;

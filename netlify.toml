@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"
+
+# Next.js-i Netlify-da işlədən rəsmi adapter (server əməliyyatları, proxy, şəkillər)
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

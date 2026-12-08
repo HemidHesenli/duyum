@@ -44,3 +44,6 @@ next-env.d.ts
 # layihə daxili qeydləri (şəxsi məlumat var) və dizayn xam faylları
 sayt-status.md
 design/
+
+# Local Netlify folder
+.netlify
