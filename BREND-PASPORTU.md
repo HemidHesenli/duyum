@@ -1,6 +1,49 @@
 # Duyum · Brend pasportu
 
-> Uşaq inkişaf mərkəzi, Bakı. Code Academy «Agentlik Günü», Sifariş №1.
+> Code Academy «Agentlik Günü», Sifariş №1. Bu səhifə AI üçün təlimatdır: komandanın hər üzvü onu öz AI köməkçisinə verir ki, hamı eyni brendi, eyni rəngləri və eyni xidmətləri tanısın.
+
+```
+Brendin adı:        Duyum («duymaq»: hiss etmək, eşitmək, anlamaq)
+Bu brend nə edir:   Bakıda 2–7 yaşlı uşaqlar üçün inkişaf mərkəzi. Loqoped, psixoloq və
+                    erqoterapevt nitq, emosiya, ünsiyyət və hərəkət üzərində oyun dilində işləyir.
+
+Kimin üçündür:      Uşağının nitqində, davranışında və ya ünsiyyətində narahatlıq görən
+                    25–40 yaşlı Bakı valideynləri (AZ / RU, əsasən telefondan) və onların
+                    2–7 yaşlı uşaqları.
+
+Xarakteri (3 söz):  Qayğıkeş · Oyunbaz · Etibarlı
+
+Rənglər və şrift:   Bənövşəyi #6B4FA0 (başlıqlar, brend) · Günəş #F6C343 (vurğu, lens)
+                    Terrakota #C5855B (düymələr) · Zeytun #444C30 (mətn) · Krem #FAF5EC (fon)
+                    Başlıq: Baloo 2 Bold · Mətn: Poppins 400/700 · Rus dili: Nunito
+
+Saytda mütləq olanlar:
+                    Uşaq gözü / Valideyn gözü keçidi · 4 xidmət (Nitq, Emosiyalar, Ünsiyyət,
+                    Hərəkət) · Mütəxəssislər (təhsil, sertifikat, iş günləri) · Kəşf oyunları ·
+                    2 dəqiqəlik inkişaf testi · Onlayn qəbul (gün + saat) + WhatsApp təsdiqi ·
+                    Rəylər · Lisenziya · Hər səhifədə zəng və WhatsApp düyməsi · AZ / RU
+
+Sahib idarə otağında nə edə bilməlidir:
+                    Email + parol + 2FA (Google Authenticator) ilə girmək · Qəbul sorğularını
+                    görmək, statusunu dəyişmək (yeni → zəng edildi → təsdiqləndi / ləğv) və
+                    silmək · Əlaqə mesajlarını oxuyub «cavablandı» qeyd etmək · İnkişaf testi
+                    nəticələrini görmək · Mütəxəssis əlavə etmək, redaktə etmək, foto yükləmək,
+                    saytda gizlətmək, silmək
+
+Böyük ideyamız:     «İki göz». Eyni sayt uşaq gözü ilə kəşf macərasıdır, valideyn gözü ilə
+                    güvən və faktlardır. Keçid böyüdücü lens kimi açılır.
+
+Gizli sürpriz ideyası:
+                    Uşaq gözündə ana səhifədəki fotonun üstündə böyüdücü gəzdirəndə 3 gizli
+                    dost tapılır (kirpi, dovşan, uğurböcəyi) və «Kəşf möhürü» qazanılır.
+                    Oyunlarla 5 möhür toplayan «Balaca Kəşfiyyatçı» nişanı alır: mərkəzə
+                    gələndə göstərir, ona hədiyyə verilir.
+```
+
+Canlı sayt: https://duyum-az.netlify.app
+
+<details>
+<summary><b>Ətraflı: səs tonu, palitranın istifadəsi, loqo, vizual dil</b></summary>
 
 ## 1. Ad və məna
 
@@ -93,3 +136,5 @@ Açıq fonda bənövşəyi yazı, tünd fonda ağ yazı.
 - Admin panel: gələn müraciətlər, test nəticələri, mütəxəssislər.
 
 *Qeyd: telefon, ünvan, statistika və rəylər nümunədir, real məlumatla əvəzlənəcək.*
+
+</details>
