@@ -91,7 +91,7 @@ export function FloatingButtons({ site }: { site: SiteInfo }) {
         target="_blank"
         rel="noreferrer"
         aria-label={ui.writeWhatsapp[lang]}
-        className="fixed right-4 bottom-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lift transition hover:-translate-y-0.5 sm:right-6"
+        className="fixed right-4 bottom-20 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lift transition hover:-translate-y-0.5 sm:right-6"
       >
         <WhatsappIcon className="h-7 w-7" />
       </a>
