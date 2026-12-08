@@ -1,8 +1,10 @@
+// Next 16-da "proxy.ts" Node.js-də işləyir və Netlify adapteri onu Windows-da paketləyə bilmir.
+// "middleware.ts" (edge) hələ dəstəklənir və Netlify-da edge function kimi işləyir.
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
 /** /admin/* üçün: sessiyanı yeniləyir, giriş yoxdursa login səhifəsinə yönləndirir */
-export async function proxy(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   let response = NextResponse.next({ request });
   const supabase = createServerClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, {
     cookies: {
