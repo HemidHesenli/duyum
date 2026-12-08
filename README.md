@@ -2,6 +2,8 @@
 
 Code Academy «Agentlik Günü», Sifariş №1. Komanda: Mürvət, Elgün, Həmid.
 
+**Canlı sayt:** https://duyum-az.netlify.app · **Brend pasportu:** [BREND-PASPORTU.md](BREND-PASPORTU.md)
+
 Valideyn saytda həm əyləncə, həm güvən görsün: sayt iki gözlə açılır.
 **Uşaq gözü:** böyüdücü ilə gizli dostlar, Kəşf oyunları, möhürlər.
 **Valideyn gözü:** xidmətlər, mütəxəssislər, inkişaf testi, qəbula yazılma.
